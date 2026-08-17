@@ -1,0 +1,46 @@
+Feature Inventory
+=================
+
+Window: 2
+Use bigrams: True
+
+Total feature templates: 38
+
++1:istitle
++1:isupper
++1:shape
++1:w.lower
++2:istitle
++2:isupper
++2:shape
++2:w.lower
+-1:istitle
+-1:isupper
+-1:shape
+-1:w.lower
+-2:istitle
+-2:isupper
+-2:shape
+-2:w.lower
+BOS1
+BOS2
+EOS1
+EOS2
+bg:-1|0
+bg:0|+1
+bias
+hasdash
+hasdigit
+haspunct
+isdigit
+istitle
+isupper
+len
+pref2
+pref3
+pref4
+shape
+suf2
+suf3
+suf4
+w.lower

@@ -1,0 +1,493 @@
+Top STATE features (by absolute weight)
+=========================================
+
++6.8713  O        shape:xxxx
++5.8772  O        shape:xxxxxx
++5.8016  O        shape:xxxxx
++5.7633  O        hasdigit
++5.7399  O        shape:X
++5.7305  O        shape:xxx
++5.3479  O        shape:xxxxxxx
++5.2501  O        shape:xxxxxxxxx
++5.1073  O        shape:xxxxxxxxxx
++5.0047  O        BOS1
++4.9620  B-ORG    -1:w.lower:v
++4.9565  O        shape:xxxxxxxx
++4.7894  O        shape:xx
++4.7400  B-LOC    +2:w.lower:yellow
++4.2208  B-PER    BOS1
++4.1478  O        suf3:day
++3.8100  O        shape:xxxxxxxxxxx
++3.6742  B-PER    -1:w.lower:b
++3.6144  B-LOC    +1:shape:dddd-dd-dd
++3.5364  B-PER    -1:shape:d.
++3.5125  B-ORG    BOS1
++3.5066  O        shape:xxxxxxxxxxxx
++3.3552  B-MISC   +1:w.lower:index
++3.2812  B-PER    +1:shape:ddxx
++3.2409  B-ORG    suf4:hire
++3.1968  B-ORG    +1:w.lower:v
++3.1482  B-LOC    -1:w.lower:near
++3.1329  B-ORG    -1:shape:Xddd
++3.0467  I-LOC    -1:w.lower:colo
++3.0467  I-LOC    bg:-1|0:colo|.
++3.0200  B-MISC   suf3:ian
++3.0166  B-MISC   w.lower:german
++3.0050  B-MISC   suf3:ese
+-2.9909  O        istitle
++2.9528  B-LOC    -2:w.lower:town
++2.9031  B-ORG    +1:shape:d
++2.8683  I-ORG    bg:-1|0:lloyd|'s
++2.8648  B-MISC   shape:X$
++2.8384  O        w.lower:minister
++2.8277  I-LOC    -1:w.lower:wisc
+
+
+Top TRANSITION features (by absolute weight)
+=============================================
+
++8.0531  B-PER   -> I-PER  
++6.7157  I-MISC  -> I-MISC 
++6.4200  B-ORG   -> I-ORG  
++6.3891  I-LOC   -> I-LOC  
++6.3674  I-ORG   -> I-ORG  
++6.2630  B-LOC   -> I-LOC  
+-6.1015  O       -> I-ORG  
++5.9882  B-MISC  -> I-MISC 
++5.0438  I-PER   -> I-PER  
+-4.7287  O       -> I-MISC 
+-4.3817  O       -> I-LOC  
+-4.1914  O       -> I-PER  
+-3.3355  B-PER   -> B-PER  
+-3.2404  B-LOC   -> I-ORG  
+-2.8374  B-MISC  -> I-ORG  
+-2.6776  I-PER   -> B-PER  
+-2.6641  B-LOC   -> B-PER  
+-2.4560  I-ORG   -> B-ORG  
+-2.3380  B-ORG   -> B-PER  
+-2.3219  B-MISC  -> I-LOC  
+-2.0907  B-ORG   -> B-ORG  
+-2.0904  B-PER   -> B-ORG  
+-2.0241  B-ORG   -> B-LOC  
++1.9710  O       -> O      
+-1.8832  I-ORG   -> B-PER  
+-1.8592  B-LOC   -> I-MISC 
+-1.8177  I-ORG   -> B-LOC  
+-1.7661  B-ORG   -> I-MISC 
+-1.5932  I-LOC   -> B-PER  
+-1.4801  I-PER   -> B-LOC  
+-1.4680  I-MISC  -> B-PER  
++1.4502  O       -> B-PER  
+-1.4117  B-ORG   -> B-MISC 
+-1.3780  B-LOC   -> B-ORG  
+-1.3664  I-ORG   -> I-PER  
+-1.3516  B-PER   -> B-MISC 
+-1.3228  I-LOC   -> I-ORG  
+-1.3218  I-PER   -> I-ORG  
+-1.2675  B-ORG   -> I-LOC  
+-1.2135  B-PER   -> I-ORG  
+
+
+Top STATE features for label B-LOC
+====================================
+
++4.7400  B-LOC    +2:w.lower:yellow
++3.6144  B-LOC    +1:shape:dddd-dd-dd
++3.1482  B-LOC    -1:w.lower:near
++2.9528  B-LOC    -2:w.lower:town
++2.8108  B-LOC    suf4:land
++2.7548  B-LOC    w.lower:france
++2.6142  B-LOC    -1:w.lower:at
++2.4970  B-LOC    suf2:ia
++2.4900  B-LOC    BOS1
++2.4737  B-LOC    +2:w.lower:up
++2.3068  B-LOC    w.lower:britain
++2.3016  B-LOC    suf4:stan
++2.2520  B-LOC    -1:w.lower:in
++2.2153  B-LOC    w.lower:germany
++2.1921  B-LOC    -1:w.lower:capital
++2.1536  B-LOC    w.lower:chile
++2.0947  B-LOC    isupper
++2.0587  B-LOC    -2:w.lower:city
++2.0486  B-LOC    w.lower:israel
++2.0440  B-LOC    +2:w.lower:ohio
++2.0274  B-LOC    suf4:rael
++2.0083  B-LOC    w.lower:england
++1.9694  B-LOC    +1:w.lower:newsroom
++1.9636  B-LOC    w.lower:pakistan
++1.9489  B-LOC    suf3:lin
++1.9372  B-LOC    w.lower:prairies
++1.8794  B-LOC    w.lower:iraq
++1.8794  B-LOC    suf3:raq
++1.8794  B-LOC    suf4:iraq
++1.8782  B-LOC    pref4:neth
++1.8670  B-LOC    -2:w.lower:village
++1.8558  B-LOC    suf3:nya
++1.8385  B-LOC    w.lower:paris
++1.8385  B-LOC    suf4:aris
++1.8162  B-LOC    pref4:balk
++1.8146  B-LOC    pref3:hun
++1.8084  B-LOC    pref2:uk
++1.7874  B-LOC    suf2:ya
++1.7783  B-LOC    pref3:bei
++1.7611  B-LOC    -2:w.lower:port
+
+
+Top STATE features for label B-MISC
+====================================
+
++3.3552  B-MISC   +1:w.lower:index
++3.0200  B-MISC   suf3:ian
++3.0166  B-MISC   w.lower:german
++3.0050  B-MISC   suf3:ese
++2.8648  B-MISC   shape:X$
++2.6467  B-MISC   pref4:fren
++2.3978  B-MISC   pref3:dem
++2.2456  B-MISC   suf3:ish
++2.2256  B-MISC   BOS1
++2.1961  B-MISC   pref4:serb
++2.1396  B-MISC   shape:XX$
++2.1134  B-MISC   pref4:mosl
++2.0763  B-MISC   suf4:ians
++1.9901  B-MISC   bg:0|+1:u.s.|open
++1.9734  B-MISC   isupper
++1.9403  B-MISC   hasdigit
++1.9230  B-MISC   pref4:chec
++1.8926  B-MISC   pref4:tuts
++1.8899  B-MISC   pref4:dutc
++1.8708  B-MISC   +1:w.lower:league
++1.8595  B-MISC   shape:xxx-Xxxxxx
++1.8264  B-MISC   w.lower:argentine
++1.8238  B-MISC   pref3:ser
++1.8110  B-MISC   suf4:nese
++1.8078  B-MISC   pref4:arab
++1.8063  B-MISC   suf3:yan
++1.8043  B-MISC   suf3:cup
++1.8006  B-MISC   shape:xxxx-Xxxxxx
++1.7905  B-MISC   -1:w.lower:million
++1.7809  B-MISC   hasdash
++1.7726  B-MISC   suf3:led
++1.7658  B-MISC   w.lower:thai
++1.7330  B-MISC   pref4:saud
++1.7253  B-MISC   w.lower:greek
++1.7253  B-MISC   suf4:reek
++1.7246  B-MISC   pref4:iraq
++1.7073  B-MISC   bg:0|+1:brussels|__EOS__
++1.7010  B-MISC   suf4:ibor
++1.6938  B-MISC   pref3:jew
++1.6921  B-MISC   bg:0|+1:games|,
+
+
+Top STATE features for label B-ORG
+====================================
+
++4.9620  B-ORG    -1:w.lower:v
++3.5125  B-ORG    BOS1
++3.2409  B-ORG    suf4:hire
++3.1968  B-ORG    +1:w.lower:v
++3.1329  B-ORG    -1:shape:Xddd
++2.9031  B-ORG    +1:shape:d
++2.8049  B-ORG    shape:XXX
++2.6710  B-ORG    bg:-1|0:__BOS__|3
++2.6234  B-ORG    bg:0|+1:3|arose
++2.6090  B-ORG    +1:w.lower:arose
++2.4658  B-ORG    pref3:bol
++2.4322  B-ORG    +1:shape:dd
++2.4030  B-ORG    +1:w.lower:yr
++2.4010  B-ORG    w.lower:arch
++2.3917  B-ORG    -1:shape:d
++2.2661  B-ORG    +1:shape:dd.dd
++2.2379  B-ORG    isupper
++2.2051  B-ORG    w.lower:barrick
++2.1426  B-ORG    +1:w.lower:party
++2.0739  B-ORG    shape:XxxxXxxx
++2.0391  B-ORG    -1:w.lower:group
++1.9963  B-ORG    shape:XX-XXXXX
++1.9664  B-ORG    w.lower:congress
++1.9252  B-ORG    w.lower:commonwealth
++1.9072  B-ORG    pref2:oa
++1.8862  B-ORG    w.lower:reuters
++1.8828  B-ORG    suf3:cor
++1.8664  B-ORG    -1:w.lower:newspaper
++1.8598  B-ORG    suf2:ex
++1.8579  B-ORG    suf2:ac
++1.8513  B-ORG    +2:w.lower:newspaper
++1.8477  B-ORG    w.lower:senate
++1.8377  B-ORG    suf4:soft
++1.8255  B-ORG    suf2:pa
++1.8219  B-ORG    pref2:ps
++1.8176  B-ORG    shape:XxxxxXxx
++1.8107  B-ORG    shape:X&X
++1.7981  B-ORG    w.lower:montpellier
++1.7911  B-ORG    -2:w.lower:minister
++1.7864  B-ORG    w.lower:sporting
+
+
+Top STATE features for label B-PER
+====================================
+
++4.2208  B-PER    BOS1
++3.6742  B-PER    -1:w.lower:b
++3.5364  B-PER    -1:shape:d.
++3.2812  B-PER    +1:shape:ddxx
++2.6964  B-PER    +1:w.lower:told
++2.6314  B-PER    pref2:mc
++2.4850  B-PER    suf2:ie
++2.4669  B-PER    +1:w.lower:b
++2.2357  B-PER    +1:shape:d-d-dd-d
++2.1807  B-PER    suf3:vic
++2.0835  B-PER    suf3:son
++2.0485  B-PER    +1:w.lower:said
++2.0220  B-PER    -1:w.lower:c
++1.9867  B-PER    shape:X.
++1.9179  B-PER    pref3:fle
++1.9131  B-PER    -1:w.lower:minister
++1.8488  B-PER    suf2:hu
++1.8278  B-PER    suf3:ang
++1.7924  B-PER    suf2:ki
++1.7901  B-PER    +2:shape:dd-d
++1.7871  B-PER    -1:w.lower:but
++1.7854  B-PER    suf3:nen
++1.7834  B-PER    +1:w.lower:added
++1.7544  B-PER    suf2:im
++1.7542  B-PER    -1:w.lower:president
++1.7079  B-PER    -2:w.lower:penalties
++1.6853  B-PER    +1:shape:dxx
++1.6722  B-PER    +2:w.lower:his
++1.6383  B-PER    pref2:mu
++1.6174  B-PER    suf3:rry
++1.6107  B-PER    +2:w.lower:out
++1.6090  B-PER    +1:shape:dd-d-dd-d
++1.5998  B-PER    pref4:dutr
++1.5907  B-PER    pref3:dav
++1.5880  B-PER    suf2:si
++1.5865  B-PER    suf3:ien
++1.5794  B-PER    suf3:ert
++1.5787  B-PER    pref3:ale
++1.5715  B-PER    suf3:ind
++1.5620  B-PER    bg:0|+1:lotte|1
+
+
+Top STATE features for label I-LOC
+====================================
+
++3.0467  I-LOC    -1:w.lower:colo
++3.0467  I-LOC    bg:-1|0:colo|.
++2.8277  I-LOC    -1:w.lower:wisc
++2.8277  I-LOC    bg:-1|0:wisc|.
++2.0562  I-LOC    +1:shape:dddd-dd-dd
++1.9979  I-LOC    -1:shape:XXX
++1.8656  I-LOC    -1:w.lower:san
++1.6930  I-LOC    +1:w.lower:hospital
++1.5685  I-LOC    -1:w.lower:new
++1.5425  I-LOC    -1:w.lower:south
++1.5281  I-LOC    suf4:blic
++1.5191  I-LOC    suf2:ea
++1.4546  I-LOC    suf3:ion
++1.3589  I-LOC    suf4:ands
++1.3478  I-LOC    +2:w.lower:week
++1.3378  I-LOC    suf3:bia
++1.3206  I-LOC    -1:shape:xx
++1.3177  I-LOC    -1:shape:Xxxx
++1.3120  I-LOC    -1:w.lower:united
++1.3086  I-LOC    suf3:lic
++1.3074  I-LOC    pref2:ri
++1.3010  I-LOC    suf2:ka
++1.2832  I-LOC    -1:shape:Xxx
++1.2680  I-LOC    -1:w.lower:de
++1.2506  I-LOC    suf2:ia
++1.2465  I-LOC    pref4:stat
++1.2415  I-LOC    bg:-1|0:lord|'s
++1.2415  I-LOC    bg:0|+1:'s|-
++1.2342  I-LOC    -1:w.lower:of
++1.2337  I-LOC    bg:-1|0:west|bank
++1.2098  I-LOC    suf2:lo
++1.1950  I-LOC    +2:shape:d.dd
++1.1896  I-LOC    +2:w.lower:pakistan
++1.1713  I-LOC    -1:w.lower:east
++1.1661  I-LOC    pref2:an
++1.1388  I-LOC    pref2:gu
++1.1364  I-LOC    +2:w.lower:school
++1.1159  I-LOC    -1:w.lower:lord
++1.1075  I-LOC    suf2:rk
++1.0874  I-LOC    pref3:jer
+
+
+Top STATE features for label I-MISC
+====================================
+
++2.6057  I-MISC   hasdigit
++2.3204  I-MISC   +1:w.lower:index
++2.0020  I-MISC   shape:xx
++1.9740  I-MISC   -1:shape:xx
++1.8253  I-MISC   -1:w.lower:world
++1.8181  I-MISC   suf3:cup
++1.7522  I-MISC   isdigit
++1.7183  I-MISC   -1:w.lower:national
++1.6169  I-MISC   bg:-1|0:serie|a
++1.5723  I-MISC   bg:0|+1:division|__EOS__
++1.5300  I-MISC   suf4:ican
++1.4800  I-MISC   -1:shape:xxx
++1.4708  I-MISC   suf4:tion
++1.4568  I-MISC   bg:-1|0:major|league
++1.4273  I-MISC   -1:w.lower:grand
++1.4269  I-MISC   pref4:kore
++1.4234  I-MISC   +2:w.lower:johnson
++1.4209  I-MISC   suf3:can
++1.4203  I-MISC   -1:w.lower:atlanta
++1.3958  I-MISC   pref2:di
++1.3848  I-MISC   w.lower:day
++1.3848  I-MISC   pref4:day
++1.3848  I-MISC   suf4:day
++1.3829  I-MISC   -2:w.lower:al
++1.3804  I-MISC   -1:w.lower:no
++1.3380  I-MISC   +1:shape:xxxxxxxxxxxx
++1.3206  I-MISC   pref3:day
++1.3171  I-MISC   pref3:kor
++1.3027  I-MISC   -2:w.lower:included
++1.2917  I-MISC   suf3:ans
++1.2838  I-MISC   pref3:ser
++1.2727  I-MISC   -2:w.lower:tour
++1.2543  I-MISC   -2:w.lower:world
++1.2485  I-MISC   bg:0|+1:league|__EOS__
++1.2414  I-MISC   -1:w.lower:winners
++1.2412  I-MISC   -1:w.lower:major
++1.2366  I-MISC   suf4:ased
++1.2162  I-MISC   bg:-1|0:central|division
++1.1959  I-MISC   -2:w.lower:english
++1.1722  I-MISC   -1:w.lower:miss
+
+
+Top STATE features for label I-ORG
+====================================
+
++2.8683  I-ORG    bg:-1|0:lloyd|'s
++2.5507  I-ORG    -1:w.lower:auth
++2.5507  I-ORG    bg:-1|0:auth|.
++2.4132  I-ORG    -1:shape:xx
++2.2106  I-ORG    -1:w.lower:cdu
++2.1649  I-ORG    bg:-1|0:moody|'s
++2.1001  I-ORG    -1:shape:xxx
++2.0343  I-ORG    +1:shape:d
++2.0145  I-ORG    -1:w.lower:lloyd
++1.9338  I-ORG    pref4:corp
++1.8306  I-ORG    -1:w.lower:moody
++1.8242  I-ORG    +1:w.lower:v
++1.7083  I-ORG    +1:shape:dd
++1.7000  I-ORG    +2:shape:ddd.dd
++1.6865  I-ORG    -2:w.lower:benevolent
++1.6851  I-ORG    -1:w.lower:assoc
++1.6851  I-ORG    bg:-1|0:assoc|.
++1.6832  I-ORG    -1:w.lower:british
++1.6423  I-ORG    -1:w.lower:of
++1.5719  I-ORG    pref4:bank
++1.5026  I-ORG    +2:w.lower:hit
++1.4788  I-ORG    -2:w.lower:shut
++1.4714  I-ORG    bg:-1|0:cdu|3
++1.4677  I-ORG    -2:w.lower:health
++1.4628  I-ORG    bg:-1|0:bank|of
++1.4508  I-ORG    +1:w.lower:party
++1.4284  I-ORG    bg:0|+1:3|.
++1.4088  I-ORG    -1:istitle
++1.3964  I-ORG    shape:xx
++1.3707  I-ORG    -1:shape:xxxxxxxx
++1.3523  I-ORG    -1:w.lower:humanitarian
++1.3276  I-ORG    bg:0|+1:affairs|.
++1.3108  I-ORG    -1:w.lower:manchester
++1.3076  I-ORG    suf4:stry
++1.3032  I-ORG    suf2:rs
++1.2950  I-ORG    -1:w.lower:european
++1.2949  I-ORG    -2:w.lower:cdu
++1.2903  I-ORG    bg:-1|0:europe|1
++1.2903  I-ORG    bg:0|+1:1|radio
++1.2771  I-ORG    bg:-1|0:humanitarian|affairs
+
+
+Top STATE features for label I-PER
+====================================
+
++2.6044  I-PER    -1:shape:X.
++2.1457  I-PER    -1:shape:xxx
++2.1187  I-PER    pref2:mc
++1.7853  I-PER    -1:w.lower:de
++1.5977  I-PER    -1:istitle
++1.5056  I-PER    suf3:son
++1.3798  I-PER    bg:0|+1:paulo|1996-08-27
++1.3414  I-PER    suf2:ez
++1.3412  I-PER    pref2:mu
++1.2633  I-PER    suf2:ga
++1.2365  I-PER    +2:w.lower:brazil
++1.2100  I-PER    +1:w.lower:(
++1.2100  I-PER    +1:shape:(
++1.1951  I-PER    +1:w.lower:1996-08-27
++1.1781  I-PER    +2:w.lower:his
++1.1752  I-PER    +1:w.lower:told
++1.1741  I-PER    -1:shape:xx
++1.1664  I-PER    +2:w.lower:5
++1.1542  I-PER    -2:shape:ddd
++1.1456  I-PER    bg:-1|0:north|island
++1.1456  I-PER    bg:0|+1:island|town
++1.0978  I-PER    bg:0|+1:paulo|,
++1.0629  I-PER    -1:w.lower:van
++1.0604  I-PER    +2:w.lower:u.s.
++1.0582  I-PER    +1:w.lower:town
++1.0441  I-PER    suf2:er
++1.0280  I-PER    -2:w.lower:manager
++1.0159  I-PER    suf3:ton
++0.9694  I-PER    -1:shape:XXX
++0.9650  I-PER    -2:w.lower:general
++0.9561  I-PER    suf3:aga
++0.9412  I-PER    +2:shape:d
++0.9402  I-PER    +2:shape:XX
++0.9287  I-PER    -2:w.lower:minister
++0.9284  I-PER    +2:w.lower:gutters
++0.9284  I-PER    bg:-1|0:saint|of
++0.9220  I-PER    shape:X.
++0.9104  I-PER    +1:w.lower:of
++0.8974  I-PER    +1:w.lower:gutters
++0.8974  I-PER    bg:0|+1:the|gutters
+
+
+Top STATE features for label O
+====================================
+
++6.8713  O        shape:xxxx
++5.8772  O        shape:xxxxxx
++5.8016  O        shape:xxxxx
++5.7633  O        hasdigit
++5.7399  O        shape:X
++5.7305  O        shape:xxx
++5.3479  O        shape:xxxxxxx
++5.2501  O        shape:xxxxxxxxx
++5.1073  O        shape:xxxxxxxxxx
++5.0047  O        BOS1
++4.9565  O        shape:xxxxxxxx
++4.7894  O        shape:xx
++4.1478  O        suf3:day
++3.8100  O        shape:xxxxxxxxxxx
++3.5066  O        shape:xxxxxxxxxxxx
++2.8384  O        w.lower:minister
++2.6201  O        pref3:aug
++2.5483  O        pref3:sep
++2.4651  O        pref4:chai
++2.4427  O        bias
++2.4068  O        w.lower:march
++2.3836  O        suf4:mber
++2.3374  O        pref2:th
++2.3115  O        bg:-1|0:russian|interior
++2.2764  O        suf2:ed
++2.2223  O        shape:x
++2.1849  O        pref2:ap
++2.1847  O        pref3:gov
++2.1548  O        suf2:ly
++2.1198  O        suf2:nt
++2.1102  O        suf2:ts
++2.1074  O        suf2:ut
++2.1057  O        suf3:ing
++2.0966  O        pref4:mini
++2.0594  O        suf4:uary
++2.0130  O        shape:xxxxxxxxxxxxxx
++2.0006  O        suf3:ous
++1.9959  O        suf2:ay
++1.9556  O        suf3:ate
++1.9487  O        suf3:ble

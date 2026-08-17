@@ -1,0 +1,28 @@
+Task 3 - CRF NER Results
+========================
+
+WINDOW: 2
+USE_BIGRAMS: True
+C1: 0.1
+C2: 0.1
+MAX_ITER: 200
+
+Entity-level F1
+Validation F1: 0.8931
+Test F1: 0.8307
+
+Token Accuracy
+Validation token acc: 0.9791
+Test token acc: 0.9638
+
+Detailed Classification Report (TEST)
+              precision    recall  f1-score   support
+
+         LOC       0.86      0.88      0.87      1668
+        MISC       0.80      0.75      0.78       702
+         ORG       0.81      0.74      0.77      1661
+         PER       0.86      0.88      0.87      1617
+
+   micro avg       0.84      0.82      0.83      5648
+   macro avg       0.83      0.81      0.82      5648
+weighted avg       0.84      0.82      0.83      5648

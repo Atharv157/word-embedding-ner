@@ -1,0 +1,20 @@
+CoNLL-2003 Dataset Info
+========================
+
+Train sentences: 14041
+Validation sentences: 3250
+Test sentences: 3453
+
+NER Tag Set:
+O, B-PER, I-PER, B-ORG, I-ORG, B-LOC, I-LOC, B-MISC, I-MISC
+
+Top 10 most frequent tags in train:
+O       169578
+B-LOC   7140
+B-PER   6600
+B-ORG   6321
+I-PER   4528
+I-ORG   3704
+B-MISC  3438
+I-LOC   1157
+I-MISC  1155

@@ -1,0 +1,14 @@
+Task 4: NER using Feature Learning (SVD + MLP)
+============================================================
+Embedding Type : SVD (unique_tf)
+Embedding Dim  : 100
+MLP Arch       : 200 → 256 → 128 → 9
+Batch Size    : 512
+Epochs        : 30
+Learning Rate : 0.0003
+OOV Strategy  : Context avg (±2 tokens)
+------------------------------------------------------------
+Token Acc     : 0.8599
+Macro-F1      : 0.4080
+------------------------------------------------------------
+Timestamp     : 2026-02-09 21:13:04.984127

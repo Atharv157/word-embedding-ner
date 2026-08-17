@@ -1,0 +1,160 @@
+
+============================================================
+METHOD: unique_tf
+============================================================
+
+--- Dimensions: 50 ---
+Word         | Top 5 Neighbors
+--------------------------------------------------
+Apple        | charging(0.83), samsung(0.82), button(0.79), versions(0.79), microsoft(0.79)
+man          | bullet(0.91), boy(0.90), later(0.89), old(0.89), wearing(0.89)
+fly          | save(0.81), home(0.80), lined(0.80), hammer(0.80), out(0.79)
+Queen        | dancer(0.82), mary(0.82), birthday(0.81), oldest(0.81), castle(0.80)
+Washington   | georgia(0.82), york(0.81), virginia(0.79), senators(0.78), wake(0.78)
+
+--- Dimensions: 100 ---
+Word         | Top 5 Neighbors
+--------------------------------------------------
+Apple        | charging(0.79), button(0.75), microsoft(0.75), samsung(0.74), versions(0.73)
+man          | boy(0.85), wearing(0.82), later(0.82), confronted(0.82), girlfriend(0.81)
+fly          | lined(0.73), out(0.72), breaking(0.71), allowing(0.70), allowed(0.70)
+Queen        | birthday(0.74), enjoying(0.73), princess(0.72), captivated(0.71), favourite(0.70)
+Washington   | georgia(0.75), administration(0.72), bush(0.72), donald(0.72), carolina(0.72)
+
+--- Dimensions: 200 ---
+Word         | Top 5 Neighbors
+--------------------------------------------------
+Apple        | charging(0.69), button(0.69), cutout(0.68), samsung(0.64), camera(0.63)
+man          | later(0.74), tried(0.73), boy(0.73), confronted(0.73), turned(0.73)
+fly          | hit(0.58), allowed(0.57), gave(0.56), allowing(0.55), 100(0.55)
+Queen        | princess(0.67), favourite(0.64), victoria(0.63), birthday(0.63), famous(0.62)
+Washington   | donald(0.68), administration(0.66), american(0.65), bush(0.64), carolina(0.64)
+
+--- Dimensions: 300 ---
+Word         | Top 5 Neighbors
+--------------------------------------------------
+Apple        | nano(0.74), charging(0.69), samsung(0.66), foreshadowed(0.64), cutout(0.62)
+man          | confronted(0.66), woman(0.66), robber(0.62), incident(0.62), boy(0.62)
+fly          | 200(0.61), 100(0.58), segers(0.54), diving(0.53), free(0.50)
+Queen        | princess(0.63), victoria(0.57), favourite(0.57), royal(0.54), enjoying(0.53)
+Washington   | american(0.58), administration(0.57), donald(0.57), carolina(0.56), secretary(0.55)
+
+============================================================
+METHOD: non_unique_tf
+============================================================
+
+--- Dimensions: 50 ---
+Word         | Top 5 Neighbors
+--------------------------------------------------
+Apple        | charging(0.86), Samsung(0.84), cutout(0.79), Microsoft(0.78), Audi(0.77)
+man          | old(0.90), bullet(0.90), arrived(0.90), wearing(0.90), boy(0.90)
+fly          | save(0.86), circle(0.84), break(0.84), lined(0.84), allowing(0.84)
+Queen        | Mary(0.85), Castle(0.81), Christmas(0.78), Happy(0.78), Victoria(0.77)
+Washington   | White(0.88), Donald(0.85), American(0.85), threat(0.85), Georgia(0.83)
+
+--- Dimensions: 100 ---
+Word         | Top 5 Neighbors
+--------------------------------------------------
+Apple        | charging(0.81), Samsung(0.77), Microsoft(0.76), button(0.75), cutout(0.72)
+man          | boy(0.85), bullet(0.84), later(0.83), tried(0.83), attacked(0.82)
+fly          | allowed(0.77), lined(0.77), allowing(0.76), hit(0.76), save(0.73)
+Queen        | Mary(0.75), Victoria(0.74), Princess(0.73), royal(0.71), Happy(0.71)
+Washington   | Donald(0.79), Bush(0.78), administration(0.77), White(0.76), American(0.75)
+
+--- Dimensions: 200 ---
+Word         | Top 5 Neighbors
+--------------------------------------------------
+Apple        | X(0.70), cutout(0.70), charging(0.69), button(0.64), Samsung(0.64)
+man          | later(0.75), attempted(0.75), tried(0.74), boy(0.74), attacked(0.73)
+fly          | hit(0.63), allowed(0.63), diving(0.62), allowing(0.60), gave(0.59)
+Queen        | Princess(0.67), Victoria(0.65), Mary(0.64), royal(0.64), favourite(0.61)
+Washington   | Bush(0.72), Donald(0.72), administration(0.70), American(0.68), secretary(0.67)
+
+--- Dimensions: 300 ---
+Word         | Top 5 Neighbors
+--------------------------------------------------
+Apple        | X(0.76), cutout(0.72), charging(0.71), Steyr(0.71), Messages(0.70)
+man          | woman(0.68), tried(0.66), attempted(0.66), incident(0.66), attacked(0.65)
+fly          | 100(0.61), 200(0.60), diving(0.58), hit(0.52), TEXAS(0.52)
+Queen        | Princess(0.61), Victoria(0.59), royal(0.59), favourite(0.57), Mary(0.56)
+Washington   | Bush(0.65), More(0.64), administration(0.62), Post(0.62), Donald(0.60)
+
+============================================================
+METHOD: unique_tfidf
+============================================================
+
+--- Dimensions: 50 ---
+Word         | Top 5 Neighbors
+--------------------------------------------------
+Apple        | amazon(0.94), microsoft(0.83), samsung(0.81), hardware(0.80), button(0.80)
+man          | old(0.87), shirt(0.86), scene(0.84), happened(0.84), attempted(0.84)
+fly          | run(0.82), grounded(0.79), hit(0.79), walk(0.78), striking(0.77)
+Queen        | royal(0.90), louise(0.88), lucy(0.87), victoria(0.85), mona(0.84)
+Washington   | donald(0.87), bush(0.84), administration(0.81), reagan(0.80), president(0.78)
+
+--- Dimensions: 100 ---
+Word         | Top 5 Neighbors
+--------------------------------------------------
+Apple        | hardware(0.77), amazon(0.76), samsung(0.76), microsoft(0.75), phones(0.73)
+man          | old(0.83), himself(0.82), him(0.82), his(0.80), attempted(0.79)
+fly          | flying(0.75), landing(0.71), flight(0.70), grounded(0.70), plane(0.69)
+Queen        | royal(0.85), kate(0.77), lucy(0.77), princess(0.74), prince(0.74)
+Washington   | donald(0.81), administration(0.73), bush(0.73), president(0.72), american(0.71)
+
+--- Dimensions: 200 ---
+Word         | Top 5 Neighbors
+--------------------------------------------------
+Apple        | samsung(0.75), motorola(0.71), hardware(0.66), phones(0.66), chipset(0.66)
+man          | him(0.78), himself(0.76), his(0.76), old(0.76), he(0.75)
+fly          | flying(0.70), landing(0.65), plane(0.64), flight(0.64), pilots(0.63)
+Queen        | royal(0.82), princess(0.76), throne(0.73), majesty(0.73), prince(0.72)
+Washington   | donald(0.73), administration(0.66), president(0.64), aides(0.61), bush(0.61)
+
+--- Dimensions: 300 ---
+Word         | Top 5 Neighbors
+--------------------------------------------------
+Apple        | samsung(0.68), motorola(0.62), hardware(0.60), microsoft(0.59), cutout(0.58)
+man          | him(0.74), his(0.72), himself(0.72), old(0.71), he(0.71)
+fly          | flying(0.64), flight(0.59), aviation(0.59), pilots(0.58), plane(0.58)
+Queen        | royal(0.76), princess(0.75), throne(0.74), majesty(0.72), prince(0.70)
+Washington   | donald(0.68), administration(0.60), president(0.59), aides(0.56), american(0.55)
+
+============================================================
+METHOD: non_unique_tfidf
+============================================================
+
+--- Dimensions: 50 ---
+Word         | Top 5 Neighbors
+--------------------------------------------------
+Apple        | Amazon(0.89), Microsoft(0.89), chipset(0.83), Samsung(0.83), users(0.82)
+man          | attempted(0.87), old(0.86), brutally(0.86), punching(0.86), robbed(0.86)
+fly          | walk(0.84), striking(0.82), run(0.81), grounded(0.81), struck(0.81)
+Queen        | Lucy(0.89), Princess(0.88), Diana(0.88), Royal(0.87), Prince(0.87)
+Washington   | Donald(0.85), White(0.84), Bush(0.84), administration(0.79), Reagan(0.79)
+
+--- Dimensions: 100 ---
+Word         | Top 5 Neighbors
+--------------------------------------------------
+Apple        | Samsung(0.78), chipset(0.77), Microsoft(0.76), Amazon(0.76), Motorola(0.76)
+man          | old(0.83), him(0.82), himself(0.81), attempted(0.80), his(0.79)
+fly          | flying(0.71), landing(0.70), grounded(0.70), flight(0.66), walk(0.66)
+Queen        | Princess(0.84), Royal(0.82), Prince(0.79), Lucy(0.78), Diana(0.76)
+Washington   | Donald(0.79), White(0.75), Bush(0.71), American(0.71), President(0.70)
+
+--- Dimensions: 200 ---
+Word         | Top 5 Neighbors
+--------------------------------------------------
+Apple        | Samsung(0.76), Motorola(0.75), chipset(0.73), phones(0.70), devices(0.68)
+man          | him(0.78), old(0.76), himself(0.76), his(0.75), he(0.75)
+fly          | flying(0.68), plane(0.65), landing(0.64), flight(0.63), pilots(0.63)
+Queen        | Princess(0.75), Royal(0.73), Majesty(0.71), Prince(0.70), throne(0.70)
+Washington   | Donald(0.71), White(0.64), Mike(0.64), administration(0.63), President(0.63)
+
+--- Dimensions: 300 ---
+Word         | Top 5 Neighbors
+--------------------------------------------------
+Apple        | Samsung(0.72), Motorola(0.69), chipset(0.65), cutout(0.65), button(0.63)
+man          | him(0.74), himself(0.72), old(0.71), his(0.71), he(0.71)
+fly          | flying(0.64), pilots(0.61), flight(0.61), plane(0.60), planes(0.59)
+Queen        | Princess(0.75), throne(0.73), Majesty(0.72), Prince(0.72), royal(0.71)
+Washington   | Donald(0.65), Post(0.57), President(0.57), administration(0.56), WASHINGTON(0.56)

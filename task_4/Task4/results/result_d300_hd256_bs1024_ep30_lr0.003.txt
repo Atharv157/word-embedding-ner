@@ -1,0 +1,15 @@
+Task 4: NER using Feature Learning (MLP)
+============================================================
+Embedding Type : GloVe
+Embedding Dim  : 300
+Hidden Dim     : 256
+Batch Size    : 1024
+Epochs        : 30
+Learning Rate : 0.003
+OOV Strategy  : Context avg (±2 tokens)
+Dummy Embed   : False
+------------------------------------------------------------
+Token Acc     : 0.8338
+Macro-F1      : 0.2936
+------------------------------------------------------------
+Timestamp     : 2026-02-10 12:37:20.677477
